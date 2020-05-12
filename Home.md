@@ -7,5 +7,5 @@ CardBattle is a fun interactive game where the user builds a deck of cards. Each
 **MVP**
 1. Design the board, write instructions, research game logic.
 2. Create a database of cards that can be drawn from the deck.
-3. Create game logic (draw cards, shuffle, withdraw cards, attack, adjust HP appropiately)
+3. Create game logic (draw cards, shuffle, withdraw cards, attack, adjust HP appropriately)
 4. Add styling 
