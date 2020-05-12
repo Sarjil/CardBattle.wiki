@@ -5,7 +5,7 @@ CardBattle is a fun interactive game where the user builds a deck of cards. Each
 [Wireframe](https://wireframe.cc/uMQmW8)
 
 **MVP**
-1. Create the board using canvas
-2. Create drag and drop functionality of cards onto the board.
-3. Create a database of cards that can be drawn from the deck.
+1. Design the board, write instructions, research game logic.
+2. Create a database of cards that can be drawn from the deck.
+3. Create game logic (draw cards, shuffle, withdraw cards, attack, adjust HP appropiately)
 4. Add styling 
